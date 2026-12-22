@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的视频网站</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #000;
+    }
+    video {
+      width: 100%;
+      max-width: 1000px;
+      max-height: 100vh;
+      background: #000;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <video controls playsinline preload="metadata">
+    <source src="video.mp4" type="video/mp4">
+    你的浏览器不支持视频播放。
+  </video>
+</body>
+</html>
